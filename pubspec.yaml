@@ -1,0 +1,27 @@
+name: bt44
+description: "A new Flutter project."
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.4 # Đảm bảo thụt vào 2 khoảng trắng
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+
+  # Bộ thư viện Firebase tương thích 100%
+  firebase_core: ^3.10.1
+  firebase_auth: ^5.4.1
+  google_sign_in: ^6.2.1
+  cloud_firestore: ^5.6.0
+  firebase_storage: ^12.4.10 # Phiên bản này khớp với core 3.x để tránh lỗi đỏ
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true

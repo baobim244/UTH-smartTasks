@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "571855410461",
+    "project_id": "bt44-b6916",
+    "storage_bucket": "bt44-b6916.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:571855410461:android:52eb5fe3caf47e16467df4",
+        "android_client_info": {
+          "package_name": "com.example.bt44"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBsUaDFZRqpEkLeW_bKkpiKY-Vh08LJjEA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
